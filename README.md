@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Photo Culling
 
 A reusable Windows desktop application for screening JPEG photography projects.
@@ -64,3 +65,6 @@ A photograph may appear in more than one review folder because the folders repre
 
 ## Practical workflow
 Start with a small test folder of 100–200 photos. Check the results, especially closed-eye and blur flags, before processing a full wedding or event. Do not send `01_Best_Photos` to a client without a final visual check.
+=======
+# SmartPhotoCulling
+>>>>>>> 2e22e03772f2db74a13e317c9b19e221e182d042
