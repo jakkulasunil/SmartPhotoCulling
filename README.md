@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Smart Photo Culling
 
 A reusable Windows desktop application for screening JPEG photography projects.
